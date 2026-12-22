@@ -1,0 +1,70 @@
+{
+  "info": {
+    "_postman_id": "129d2763-7bd1-47f8-9f72-b82dffc4f343",
+    "name": "DisastarRecovery",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52049003",
+    "_collection_link": "https://go.postman.co/collection/52049003-129d2763-7bd1-47f8-9f72-b82dffc4f343?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "BackUp",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "localhost:8080/backup/start",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "backup",
+            "start"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Restore",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "localhost:8080/backup/restore/10",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "backup",
+            "restore",
+            "10"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get RestoreBackup",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:8080/backup/status/9",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "backup",
+            "status",
+            "9"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
